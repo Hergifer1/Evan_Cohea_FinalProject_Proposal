@@ -1,7 +1,7 @@
 # Project Proposal
 
 ## Repository
-<Link to your project's public GitHub respository>
+https://github.com/Hergifer1/Evan_Cohea_FinalProject
 
 ## Description
 I want to essentailly recreate the dinosaur game that Google plays when you don't have internet. It's relevant because it's a game everyone's probably played at least once.
